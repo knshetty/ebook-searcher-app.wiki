@@ -1,0 +1,1 @@
+This web-app is an interactive tool, which is designed to be heavily mouse-centric. Which means that, mouse interactions (i.e. mouse-up event) on any visual-blocks found in the Workspace fires one or many operations like data-mining and/or data-aggregation behind the scenes.
