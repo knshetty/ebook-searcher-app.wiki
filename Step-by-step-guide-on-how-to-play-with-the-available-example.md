@@ -1,6 +1,6 @@
 The below shown screenshot image attempt's to guide you through an use-case. That is, a step-by-step instruction on how to play with an available example, so as to get familiar with this eBook Searcher web-app.
 
-
+![eBook Searcher app - Interactive - UseCase - Example1.png](https://raw.githubusercontent.com/knshetty/ebook-searcher-app/master/images/wiki/eBook%20Searcher%20app%20-%20Interactive%20-%20UseCase%20-%20Example1.png)
 
 This interactive eBook Searcher web-app contains **Block DSL Editor**. This **Block DSL Editor** is composed of two zones i.e. Red zone & Green zone as highlighted in the above screenshot. Red zone is referred to as the Toolbox & Green zone is the Workspace.
 
